@@ -1,4 +1,4 @@
-Create Account				(B)
+``Create Account				(B)
 Sign-up for Premium Membership		(FD)
 Re-Subscribe					(C)
 Log In						(B)
@@ -12,10 +12,10 @@ Delete Character				(C?)
 
 Equip Weapon					(FD)
 View Owned Weapons			(B)
-Un-Equip Weapon				(C?)
+Un-Equip Weapon				(C?)`br`
 
-Equip Armour					(FD)
-View Owned Armour				(B)
+Equip Armour			        (FD)
+View Owned Armour			(B)
 Un-Equip Armour				(C?)
 
 Add Spells & Abilities				(FD)
